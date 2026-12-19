@@ -54,7 +54,7 @@ if section == "Page Info":
   5. Click Generate.
   """)
 
-  st.sidebar.info("Developed by Rahul G")
+  st.sidebar.info("Developed by Prajwal s")
   st.sidebar.caption("Version 1.0 | 2026")
 
 elif section == "Profile":
