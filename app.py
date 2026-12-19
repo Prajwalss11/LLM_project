@@ -11,4 +11,4 @@ st.caption("This application generates Questions and answers for interviews")
 
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
 
-role = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
+difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
