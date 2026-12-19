@@ -1,5 +1,5 @@
 import streamlit as st
-import groq as groq
+from groq import Groq
 
 st.set_page_config(page_title = "myapp_llm", layout = "centered")
 
