@@ -15,4 +15,3 @@ difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Adva
 
 model = st.selectbox("Model, "qwen/qwen3.8-27b", "openai/gpt-oss-120b",])
 
-key = st.secrets['GROQ_API_KEY']
