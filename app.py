@@ -12,6 +12,3 @@ st.caption("This application generates Questions and answers for interviews")
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
 
 difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
-
-model = st.selectbox("Model, "qwen/qwen3.8-27b", "openai/gpt-oss-120b",])
-
